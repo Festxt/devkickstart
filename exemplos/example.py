@@ -56,7 +56,7 @@ def buscar_usuario():
 
 # Loop principal
 def iniciar_sistema():
-    while True:
+    while opcao != 4:
         mostrar_menu()
         opcao = input("Escolha uma opção (1-4): ").strip()
 
@@ -66,11 +66,9 @@ def iniciar_sistema():
             listar_usuarios()
         elif opcao == '3':
             buscar_usuario()
-        elif opcao == '4':
-            print("Encerrando o sistema... 👋")
-            break
         else:
             print("Opção inválida! Tente novamente.")
+    print("Obrigado por usar este menu 😀, encerrando o sistema... 👋")
 
 
 # Ponto de entrada
